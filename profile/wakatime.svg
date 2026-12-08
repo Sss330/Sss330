@@ -50,54 +50,54 @@
             mask="url(#rect-mask)"
             x="25.00"
             y="0"
-            width="368.58"
+            width="368.21"
             height="8"
             fill="#b07219"
           />
           <rect
             mask="url(#rect-mask)"
-            x="393.58"
+            x="393.21"
             y="0"
-            width="28.75"
+            width="28.66"
             height="8"
             fill="#e34c26"
           />
           <rect
             mask="url(#rect-mask)"
-            x="422.33"
+            x="421.88"
             y="0"
-            width="22.62"
+            width="22.84"
             height="8"
             fill="#cb171e"
           />
           <rect
             mask="url(#rect-mask)"
-            x="444.94"
+            x="444.71"
             y="0"
-            width="8.64"
+            width="8.61"
             height="8"
             fill="#0060ac"
           />
           <rect
             mask="url(#rect-mask)"
-            x="453.58"
+            x="453.33"
             y="0"
-            width="6.85"
+            width="6.83"
             height="8"
             fill="#8B949E"
           />
           <rect
             mask="url(#rect-mask)"
-            x="460.44"
+            x="460.16"
             y="0"
-            width="4.56"
+            width="4.84"
             height="8"
-            fill="#8B949E"
+            fill="#336791"
           />
       
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
-      <text x="15" y="10" class="lang-name">Java - 210 hrs 4 mins</text>
+      <text x="15" y="10" class="lang-name">Java - 210 hrs 31 mins</text>
     </g>
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
@@ -105,7 +105,7 @@
     </g>
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#cb171e" />
-      <text x="15" y="10" class="lang-name">YAML - 12 hrs 53 mins</text>
+      <text x="15" y="10" class="lang-name">YAML - 13 hrs 3 mins</text>
     </g>
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#0060ac" />
@@ -116,8 +116,8 @@
       <text x="15" y="10" class="lang-name">Java Properties - 3 hrs 54 mins</text>
     </g>
     <g transform="translate(230, 75)">
-      <circle cx="5" cy="6" r="5" fill="#8B949E" />
-      <text x="15" y="10" class="lang-name">Properties - 2 hrs 36 mins</text>
+      <circle cx="5" cy="6" r="5" fill="#336791" />
+      <text x="15" y="10" class="lang-name">SQL - 2 hrs 46 mins</text>
     </g>
     </svg>
   </g>
