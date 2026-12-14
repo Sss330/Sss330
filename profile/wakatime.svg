@@ -50,29 +50,29 @@
             mask="url(#rect-mask)"
             x="25.00"
             y="0"
-            width="368.21"
+            width="367.85"
             height="8"
             fill="#b07219"
           />
           <rect
             mask="url(#rect-mask)"
-            x="393.21"
+            x="392.85"
             y="0"
-            width="28.66"
+            width="28.63"
             height="8"
             fill="#e34c26"
           />
           <rect
             mask="url(#rect-mask)"
-            x="421.87"
+            x="421.49"
             y="0"
-            width="22.84"
+            width="22.81"
             height="8"
             fill="#cb171e"
           />
           <rect
             mask="url(#rect-mask)"
-            x="444.71"
+            x="444.30"
             y="0"
             width="8.61"
             height="8"
@@ -80,17 +80,17 @@
           />
           <rect
             mask="url(#rect-mask)"
-            x="453.32"
+            x="452.91"
             y="0"
-            width="6.83"
+            width="6.82"
             height="8"
             fill="#8B949E"
           />
           <rect
             mask="url(#rect-mask)"
-            x="460.16"
+            x="459.73"
             y="0"
-            width="4.84"
+            width="5.27"
             height="8"
             fill="#336791"
           />
@@ -117,7 +117,7 @@
     </g>
     <g transform="translate(230, 75)">
       <circle cx="5" cy="6" r="5" fill="#336791" />
-      <text x="15" y="10" class="lang-name">SQL - 2 hrs 46 mins</text>
+      <text x="15" y="10" class="lang-name">SQL - 3 hrs</text>
     </g>
     </svg>
   </g>
