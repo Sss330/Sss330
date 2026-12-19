@@ -88,16 +88,16 @@
           />
           <rect
             mask="url(#rect-mask)"
-            x="459.73"
+            x="459.72"
             y="0"
-            width="5.27"
+            width="5.28"
             height="8"
             fill="#336791"
           />
       
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
-      <text x="15" y="10" class="lang-name">Java - 210 hrs 34 mins</text>
+      <text x="15" y="10" class="lang-name">Java - 210 hrs 35 mins</text>
     </g>
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
